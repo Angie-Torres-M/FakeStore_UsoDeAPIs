@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Define el conjunto de caracteres del documento -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Hace que la página sea responsive -->
+    <title>Header | FakeStore</title>
+    <!-- Título de la pestaña del navegador -->
+
+    <!-- CSS propio para estilos del header -->
+    <link rel="stylesheet" href="./css/header.css" />
+
+    <!-- Bootstrap para estilos base y soporte del menú colapsable -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Librería de íconos FontAwesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- logoo que aparecerá en la pestaña del navegador -->
+    <link rel="logo" type="image/png" href="./images/logo.png" />
+  </head>
+
+  <body>
+    <!-- Header principal del sitio, marcado como banner accesible -->
+    <header
+      class="header header-fijo fixed-top"
+      role="banner"
+      aria-label="Encabezado del sitio"
+    >
+      <!-- Franja superior con mensaje promocional -->
+      <p class="promocion m-0 text-center">
+       Free shipping on orders over $300.00 USD!
+      </p>
+
+      <!-- ======== VERSIÓN ESCRITORIO / TABLET GRANDE ======== -->
+      <div class="col-12 header-wrap header-desktop">
+        <div class="header-container">
+          <!-- Logo principal con enlace al inicio -->
+          <div class="logo">
+            <a href="index.html" class="inicio" aria-label="Ir al inicio">
+              <img src="./images/logo.png" alt="FakeStore" />
+            </a>
+          </div>
+
+          <!-- Barra de búsqueda -->
+          <div class="buscador">
+            <form
+              class="buscador"
+              role="search"
+              aria-label="Buscador del sitio"
+            >
+              <input
+                type="search"
+                name="q"
+                placeholder="Search FakeStore"
+                aria-label="Término de búsqueda"
+              />
+              <button type="submit" aria-label="Buscar">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              </button>
+            </form>
+          </div>
+
+          <!-- Navegación principal del sitio -->
+          <div class="header-actions">
+            <nav class="menu" role="navigation" aria-label="Menú principal">
+              <ul>
+                <!-- Menú desplegable: Inicio -->
+                <li class="dropdown">
+                  <a href="index.html">LANDINGPAGE</a>
+                  <ul class="dropdown-menu">
+                    <li> <a href="index.html#about">About This Project</a></li>
+                    <li> <a href="index.html#productos">Best Sellers</a></li>
+                 </ul>
+                </li>
+
+                <!-- Menú desplegable: Catálogo -->
+                <li class="dropdown">
+                  <a href="./productos.html">CATALOGUE</a>
+                  <ul class="dropdown-menu">
+                    <li><a href="productos.html#Destacados">SPOTLIGHT</a></li>
+                
+                  </ul>
+                </li>
+
+                  <!-- Enlaces directos -->
+                <li><a href="./contacto.html">CONTACT</a></li>
+                <li><a href="./reseñas.html">REVIEWS</a></li>
+
+                <!-- logoo del carrito -->
+                <li>
+                  <a href="./carrito.html" aria-label="Ver carrito de compras">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+
+            <!-- Íconos de redes sociales -->
+            <ul class="header-redes">
+              <li>
+                <a href="#" aria-label="Instagram"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </li>
+              <li>
+                <a href="#" aria-label="Facebook"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+              </li>
+              <li>
+                <a href="#" aria-label="X (Twitter)"
+                  ><i class="fa-brands fa-x-twitter"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Línea decorativa bajo el header fijo -->
+   <!-- Línea separadora elegante -->
+<hr class="divider-header">
+    <!-- Scripts del proyecto -->
+    <script type="module" src="/js/main.js"></script>
+
+    <!-- Bundle de Bootstrap que incluye Popper para menús -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

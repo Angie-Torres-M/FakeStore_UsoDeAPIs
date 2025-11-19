@@ -1,0 +1,55 @@
+/* ===== Layout general ===== */
+.about-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* ===== Tarjetas / Secciones ===== */
+.about-section {
+  background: #FFF6FA; /* fondo crema rosado */
+  border-radius: 10px;
+  padding: 1.8rem;
+  margin-bottom: 1.6rem;
+  box-shadow: 0px 4px 12px rgba(122, 16, 52, 0.12); /* sombra rosada suave */
+  border: 1px solid rgba(122, 16, 52, 0.10); /* borde guinda muy ligero */
+}
+
+/* ===== Titulares ===== */
+.about-container h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #7A1034; /* guinda primario */
+}
+
+.about-container h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: .7rem;
+  margin-top: 1rem;
+  color: #520A24; /* guinda oscuro */
+}
+
+/* ===== Texto ===== */
+.about-container p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #6A4253; /* gris-guinda neutro (mezcla elegante) */
+}
+
+.about-section ul li {
+  color: #7A1034; /* guinda del sistema */
+  margin-bottom: .5rem;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 600px) {
+  .about-section {
+    padding: 1.2rem;
+  }
+
+  .about-container h1 {
+    font-size: 1.9rem;
+  }
+}
